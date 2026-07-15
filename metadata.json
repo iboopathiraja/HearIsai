@@ -1,0 +1,6 @@
+{
+  "name": "HearIsai",
+  "description": "Fast & Private Offline Music Player Landing Page",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
