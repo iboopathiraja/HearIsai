@@ -13,7 +13,7 @@ export default function App() {
         <Navbar />
         <main className="flex-grow">
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<PrivacyPolicy />} />
             <Route path="/policy" element={<PrivacyPolicy />} />
           </Routes>
         </main>
