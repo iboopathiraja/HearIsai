@@ -27,15 +27,15 @@ export default function Navbar() {
             <div className="ml-10 flex items-baseline space-x-8">
               <Link
                 to="/"
-                className={`${location.pathname === '/' ? 'text-white' : 'text-gray-300'} hover:text-brand-400 px-3 py-2 rounded-md text-sm font-medium transition-colors`}
-              >
-                Home
-              </Link>
-              <Link
-                to="/policy"
-                className={`${location.pathname === '/policy' ? 'text-white' : 'text-gray-300'} hover:text-brand-400 px-3 py-2 rounded-md text-sm font-medium transition-colors`}
+                className={`${location.pathname === '/' || location.pathname === '/policy' ? 'text-white' : 'text-gray-300'} hover:text-brand-400 px-3 py-2 rounded-md text-sm font-medium transition-colors`}
               >
                 Privacy Policy
+              </Link>
+              <Link
+                to="/about"
+                className={`${location.pathname === '/about' ? 'text-white' : 'text-gray-300'} hover:text-brand-400 px-3 py-2 rounded-md text-sm font-medium transition-colors`}
+              >
+                About
               </Link>
               <a
                 href="mailto:boopathiraja.brk@gmail.com"
@@ -66,16 +66,16 @@ export default function Navbar() {
             <Link
               to="/"
               onClick={closeMenu}
-              className={`${location.pathname === '/' ? 'text-white' : 'text-gray-300'} hover:text-white block px-3 py-2 rounded-md text-base font-medium w-full text-left`}
-            >
-              Home
-            </Link>
-            <Link
-              to="/policy"
-              onClick={closeMenu}
-              className={`${location.pathname === '/policy' ? 'text-white' : 'text-gray-300'} hover:text-white block px-3 py-2 rounded-md text-base font-medium w-full text-left`}
+              className={`${location.pathname === '/' || location.pathname === '/policy' ? 'text-white' : 'text-gray-300'} hover:text-white block px-3 py-2 rounded-md text-base font-medium w-full text-left`}
             >
               Privacy Policy
+            </Link>
+            <Link
+              to="/about"
+              onClick={closeMenu}
+              className={`${location.pathname === '/about' ? 'text-white' : 'text-gray-300'} hover:text-white block px-3 py-2 rounded-md text-base font-medium w-full text-left`}
+            >
+              About
             </Link>
             <a
               href="mailto:boopathiraja.brk@gmail.com"

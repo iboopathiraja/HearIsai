@@ -14,6 +14,7 @@ export default function App() {
         <main className="flex-grow">
           <Routes>
             <Route path="/" element={<PrivacyPolicy />} />
+            <Route path="/about" element={<Home />} />
             <Route path="/policy" element={<PrivacyPolicy />} />
           </Routes>
         </main>

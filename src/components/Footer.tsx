@@ -14,8 +14,8 @@ export default function Footer() {
         </div>
         
         <div className="flex space-x-6 text-sm text-gray-500">
-          <Link to="/" className="hover:text-brand-400 transition-colors">Home</Link>
-          <Link to="/policy" className="hover:text-brand-400 transition-colors">Privacy Policy</Link>
+          <Link to="/" className="hover:text-brand-400 transition-colors">Privacy Policy</Link>
+          <Link to="/about" className="hover:text-brand-400 transition-colors">About</Link>
           <a href="mailto:boopathiraja.brk@gmail.com" className="hover:text-brand-400 transition-colors">Contact</a>
         </div>
       </div>

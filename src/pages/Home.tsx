@@ -69,7 +69,7 @@ export default function Home() {
                   <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.34 6.34l-5.69 5.69-1.41-1.42 5.69-5.69L12 1.5h8v8l-2.66-3.16zM6.66 17.66l5.69-5.69 1.41 1.42-5.69 5.69L12 22.5H4v-8l2.66 3.16z" /></svg>
                   Download App
                 </button>
-                <Link to="/policy" className="px-8 py-4 rounded-full font-semibold text-lg text-white border border-gray-700 hover:bg-gray-800 transition-colors inline-flex justify-center items-center">
+                <Link to="/" className="px-8 py-4 rounded-full font-semibold text-lg text-white border border-gray-700 hover:bg-gray-800 transition-colors inline-flex justify-center items-center">
                   Read Privacy Policy
                 </Link>
               </div>
